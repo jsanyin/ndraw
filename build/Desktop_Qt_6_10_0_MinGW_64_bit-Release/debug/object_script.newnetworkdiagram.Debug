@@ -1,0 +1,16 @@
+debug/addnodecommand.o
+debug/customgraphicsview.o
+debug/deletenodecommand.o
+debug/interface.o
+debug/interfacelabel.o
+debug/link.o
+debug/main.o
+debug/mainwindow.o
+debug/movenodecommand.o
+debug/node.o
+debug/moc_customgraphicsview.o
+debug/moc_interface.o
+debug/moc_interfacelabel.o
+debug/moc_link.o
+debug/moc_mainwindow.o
+debug/moc_node.o
